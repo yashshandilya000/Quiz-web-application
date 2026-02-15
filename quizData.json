@@ -1,0 +1,398 @@
+[
+    {
+      "id": 1,
+      "name": "python",
+      "title": "Python Quiz",
+      "description": "Test your Python knowledge with this quiz!",
+      "image": "https://pythongeeks.org/wp-content/uploads/2021/12/python-quiz.webp",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the output of print(2 ** 3)?",
+          "options": ["6", "8", "9", "12"],
+          "correctAnswer": 1,
+          "explanation": "2 ** 3 means 2 to the power of 3, which equals 8."
+        },
+        {
+          "id": 2,
+          "question": "Which of the following is used to define a function in Python?",
+          "options": ["function", "def", "func", "define"],
+          "correctAnswer": 1,
+          "explanation": "The 'def' keyword is used to define a function in Python."
+        },
+        {
+          "id": 3,
+          "question": "What is the correct way to create a list in Python?",
+          "options": ["list = (1, 2, 3)", "list = [1, 2, 3]", "list = {1, 2, 3}", "list = <1, 2, 3>"],
+          "correctAnswer": 1,
+          "explanation": "Square brackets [] are used to create a list in Python."
+        },
+        {
+          "id": 4,
+          "question": "Which method is used to add an element to the end of a list?",
+          "options": ["add()", "append()", "insert()", "extend()"],
+          "correctAnswer": 1,
+          "explanation": "The append() method adds an element to the end of a list."
+        },
+        {
+          "id": 5,
+          "question": "What is the output of len('Python')?",
+          "options": ["5", "6", "7", "8"],
+          "correctAnswer": 1,
+          "explanation": "The string 'Python' has 6 characters, so len('Python') returns 6."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name":"java",
+      "title": "Java Quiz",
+      "description": "Test your Java knowledge with this quiz!",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.AdQKUIVVA9vqlp4-MgqA3gHaD4?pid=Api&P=0&h=180",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which of the following is the correct way to declare a variable in Java?",
+          "options": ["int x = 5;", "var x = 5;", "x = 5;", "declare int x = 5;"],
+          "correctAnswer": 0,
+          "explanation": "In Java, variables are declared with their type followed by the variable name."
+        },
+        {
+          "id": 2,
+          "question": "What is the main method signature in Java?",
+          "options": ["public static void main(String args[])", "public void main(String args[])", "static void main(String args[])", "main(String args[])"],
+          "correctAnswer": 0,
+          "explanation": "The main method must be public, static, void, and take String array as parameter."
+        },
+        {
+          "id": 3,
+          "question": "Which keyword is used to inherit a class in Java?",
+          "options": ["inherits", "extends", "implements", "super"],
+          "correctAnswer": 1,
+          "explanation": "The 'extends' keyword is used for class inheritance in Java."
+        },
+        {
+          "id": 4,
+          "question": "What is the size of int in Java?",
+          "options": ["2 bytes", "4 bytes", "8 bytes", "16 bytes"],
+          "correctAnswer": 1,
+          "explanation": "In Java, int is 32 bits or 4 bytes in size."
+        },
+        {
+          "id": 5,
+          "question": "Which of these is not a primitive data type in Java?",
+          "options": ["int", "float", "boolean", "String"],
+          "correctAnswer": 3,
+          "explanation": "String is a reference type, not a primitive data type in Java."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name":"javascript",
+      "title": "JavaScript Quiz",
+      "description": "Test your JavaScript knowledge with this quiz!",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.SUCbo8YYWnso7JT6tNSyDQHaEG?pid=Api&P=0&h=180",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the output of typeof null?",
+          "options": ["null", "undefined", "object", "string"],
+          "correctAnswer": 2,
+          "explanation": "typeof null returns 'object' due to a historical bug in JavaScript."
+        },
+        {
+          "id": 2,
+          "question": "Which method is used to add elements to the end of an array?",
+          "options": ["push()", "pop()", "shift()", "unshift()"],
+          "correctAnswer": 0,
+          "explanation": "The push() method adds elements to the end of an array."
+        },
+        {
+          "id": 3,
+          "question": "What is the difference between == and === in JavaScript?",
+          "options": ["No difference", "== checks type, === doesn't", "=== checks type, == doesn't", "Both check type"],
+          "correctAnswer": 2,
+          "explanation": "=== checks both value and type, while == only checks value with type coercion."
+        },
+        {
+          "id": 4,
+          "question": "How do you declare a variable in JavaScript?",
+          "options": ["var x;", "let x;", "const x;", "All of the above"],
+          "correctAnswer": 3,
+          "explanation": "JavaScript supports var, let, and const for variable declaration."
+        },
+        {
+          "id": 5,
+          "question": "What is a closure in JavaScript?",
+          "options": ["A loop", "A function with access to outer variables", "A conditional statement", "An object"],
+          "correctAnswer": 1,
+          "explanation": "A closure is a function that has access to variables in its outer scope."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name":"c",
+      "title": "C Quiz",
+      "description": "Test your C knowledge with this quiz!",
+      "image": "https://quizizz.com/media/resource/gs/quizizz-media/quizzes/0aa7e462-1a14-4bea-b3e0-216052de4a27",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which header file is required for input/output operations in C?",
+          "options": ["stdio.h", "stdlib.h", "string.h", "math.h"],
+          "correctAnswer": 0,
+          "explanation": "stdio.h (standard input/output header) is required for I/O operations."
+        },
+        {
+          "id": 2,
+          "question": "What is the correct way to declare a pointer in C?",
+          "options": ["int ptr;", "int *ptr;", "int &ptr;", "pointer int ptr;"],
+          "correctAnswer": 1,
+          "explanation": "The asterisk (*) is used to declare a pointer in C."
+        },
+        {
+          "id": 3,
+          "question": "Which function is used to allocate memory dynamically in C?",
+          "options": ["alloc()", "malloc()", "calloc()", "Both malloc() and calloc()"],
+          "correctAnswer": 3,
+          "explanation": "Both malloc() and calloc() are used for dynamic memory allocation."
+        },
+        {
+          "id": 4,
+          "question": "What is the size of char in C?",
+          "options": ["1 byte", "2 bytes", "4 bytes", "8 bytes"],
+          "correctAnswer": 0,
+          "explanation": "char is always 1 byte in size in C."
+        },
+        {
+          "id": 5,
+          "question": "Which operator is used to access the value of a pointer?",
+          "options": ["&", "*", "->", "::"],
+          "correctAnswer": 1,
+          "explanation": "The dereference operator (*) is used to access the value of a pointer."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name":"C++",
+      "title": "C++ Quiz",
+      "description": "Test your C++ knowledge with this quiz!",
+      "image": "https://i.ytimg.com/vi/FYZpHyAVCL8/maxresdefault.jpg",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which of the following is not a feature of C++?",
+          "options": ["Object-oriented programming", "Operator overloading", "Multiple inheritance", "Garbage collection"],
+          "correctAnswer": 3,
+          "explanation": "C++ does not have automatic garbage collection like Java or C#."
+        },
+        {
+          "id": 2,
+          "question": "What is the correct syntax for a class in C++?",
+          "options": ["class MyClass { };", "Class MyClass { };", "class MyClass ( );", "CLASS MyClass { };"],
+          "correctAnswer": 0,
+          "explanation": "The 'class' keyword (lowercase) followed by class name and braces is correct."
+        },
+        {
+          "id": 3,
+          "question": "Which access specifier is default for class members in C++?",
+          "options": ["public", "private", "protected", "internal"],
+          "correctAnswer": 1,
+          "explanation": "Class members are private by default in C++."
+        },
+        {
+          "id": 4,
+          "question": "What is the output stream object in C++?",
+          "options": ["cin", "cout", "cerr", "clog"],
+          "correctAnswer": 1,
+          "explanation": "cout is the standard output stream object in C++."
+        },
+        {
+          "id": 5,
+          "question": "Which operator is used for scope resolution in C++?",
+          "options": [".", "->", "::", "::>"],
+          "correctAnswer": 2,
+          "explanation": "The scope resolution operator (::) is used to access global variables or class members."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name":"php",
+      "title": "PHP Quiz",
+      "description": "Test your PHP knowledge with this quiz!",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.mepHYA7BRy7JnnJGf650IgHaDt?pid=Api&P=0&h=180",
+      "questions": [
+        {
+          "id": 1,
+          "question": "How do you start a PHP script?",
+          "options": ["<php>", "<?php", "<script>", "<?"],
+          "correctAnswer": 1,
+          "explanation": "PHP scripts start with <?php tag."
+        },
+        {
+          "id": 2,
+          "question": "Which symbol is used to declare a variable in PHP?",
+          "options": ["@", "#", "$", "%"],
+          "correctAnswer": 2,
+          "explanation": "Variables in PHP are declared with the $ symbol."
+        },
+        {
+          "id": 3,
+          "question": "What is the correct way to create an array in PHP?",
+          "options": ["array()", "[]", "Both array() and []", "new Array()"],
+          "correctAnswer": 2,
+          "explanation": "Both array() and [] can be used to create arrays in PHP."
+        },
+        {
+          "id": 4,
+          "question": "Which function is used to include a file in PHP?",
+          "options": ["import", "include", "require", "Both include and require"],
+          "correctAnswer": 3,
+          "explanation": "Both include and require can be used to include files in PHP."
+        },
+        {
+          "id": 5,
+          "question": "What does PHP stand for?",
+          "options": ["Personal Home Page", "PHP: Hypertext Preprocessor", "Private Home Page", "Public Hypertext Processor"],
+          "correctAnswer": 1,
+          "explanation": "PHP stands for 'PHP: Hypertext Preprocessor' (recursive acronym)."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name":"html",
+      "title": "HTML Quiz",
+      "description": "Test your HTML knowledge with this quiz!",
+      "image": "https://i.ytimg.com/vi/lfjBJHN7vUo/maxresdefault.jpg",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What does HTML stand for?",
+          "options": ["Hypertext Markup Language", "High Tech Modern Language", "Home Tool Markup Language", "Hyperlink and Text Markup Language"],
+          "correctAnswer": 0,
+          "explanation": "HTML stands for Hypertext Markup Language."
+        },
+        {
+          "id": 2,
+          "question": "Which tag is used to create a hyperlink?",
+          "options": ["<link>", "<a>", "<href>", "<url>"],
+          "correctAnswer": 1,
+          "explanation": "The <a> tag is used to create hyperlinks in HTML."
+        },
+        {
+          "id": 3,
+          "question": "Which attribute is used to specify the URL in a hyperlink?",
+          "options": ["src", "href", "link", "url"],
+          "correctAnswer": 1,
+          "explanation": "The href attribute specifies the URL of the page the link goes to."
+        },
+        {
+          "id": 4,
+          "question": "Which tag is used to display images?",
+          "options": ["<image>", "<img>", "<picture>", "<src>"],
+          "correctAnswer": 1,
+          "explanation": "The <img> tag is used to display images in HTML."
+        },
+        {
+          "id": 5,
+          "question": "What is the correct HTML tag for the largest heading?",
+          "options": ["<h6>", "<h1>", "<heading>", "<header>"],
+          "correctAnswer": 1,
+          "explanation": "<h1> is the largest heading tag in HTML."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name":"css",
+      "title": "CSS Quiz",
+      "description": "Test your CSS knowledge with this quiz!",
+      "image": "https://www.bapugraphics.com/quiz/wp-content/uploads/2017/07/Basic-CSS-Quiz-Questions-with-Answers.jpg",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What does CSS stand for?",
+          "options": ["Cascading Style Sheets", "Creative Style Sheets", "Computer Style Sheets", "Colorful Style Sheets"],
+          "correctAnswer": 0,
+          "explanation": "CSS stands for Cascading Style Sheets."
+        },
+        {
+          "id": 2,
+          "question": "Which property is used to change the background color?",
+          "options": ["color", "background-color", "bg-color", "background"],
+          "correctAnswer": 1,
+          "explanation": "The background-color property is used to set the background color."
+        },
+        {
+          "id": 3,
+          "question": "How do you select an element with id 'header'?",
+          "options": [".header", "#header", "header", "*header"],
+          "correctAnswer": 1,
+          "explanation": "The # symbol is used to select elements by ID in CSS."
+        },
+        {
+          "id": 4,
+          "question": "Which property is used to control the spacing between lines?",
+          "options": ["line-height", "spacing", "line-spacing", "text-spacing"],
+          "correctAnswer": 0,
+          "explanation": "The line-height property controls the spacing between lines."
+        },
+        {
+          "id": 5,
+          "question": "What is the default value of the position property?",
+          "options": ["relative", "absolute", "fixed", "static"],
+          "correctAnswer": 3,
+          "explanation": "The default value of the position property is 'static'."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name":"sql",
+      "title": "SQL Quiz",
+      "description": "Test your SQL knowledge with this quiz!",
+      "image": "https://i.pinimg.com/736x/8f/58/d4/8f58d4a9d97d27ed0a565a701ef44f02.jpg",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which SQL statement is used to extract data from a database?",
+          "options": ["EXTRACT", "SELECT", "GET", "OPEN"],
+          "correctAnswer": 1,
+          "explanation": "The SELECT statement is used to extract data from a database."
+        },
+        {
+          "id": 2,
+          "question": "Which clause is used to filter records in SQL?",
+          "options": ["WHERE", "FILTER", "HAVING", "IF"],
+          "correctAnswer": 0,
+          "explanation": "The WHERE clause is used to filter records based on conditions."
+        },
+        {
+          "id": 3,
+          "question": "Which SQL keyword is used to sort the result set?",
+          "options": ["SORT", "ORDER BY", "SORT BY", "ARRANGE"],
+          "correctAnswer": 1,
+          "explanation": "ORDER BY is used to sort the result set in ascending or descending order."
+        },
+        {
+          "id": 4,
+          "question": "Which SQL statement is used to insert new data into a database?",
+          "options": ["INSERT INTO", "ADD", "CREATE", "PUT"],
+          "correctAnswer": 0,
+          "explanation": "INSERT INTO is used to insert new data into a database table."
+        },
+        {
+          "id": 5,
+          "question": "Which SQL function is used to count the number of rows?",
+          "options": ["COUNT()", "NUMBER()", "SUM()", "TOTAL()"],
+          "correctAnswer": 0,
+          "explanation": "COUNT() function is used to count the number of rows in a result set."
+        }
+      ]
+    }
+]

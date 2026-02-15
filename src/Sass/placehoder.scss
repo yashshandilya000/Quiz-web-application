@@ -1,0 +1,10 @@
+%reset-anchor-typo{
+ text-decoration: none;
+ color: inherit;
+ font-size: inherit;
+ font-weight: inherit;
+ cursor: pointer;
+ &:hover {
+      text-decoration: underline;
+ }
+}
